@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "port": 5432,
+  "dbname": "hospital_db",
+  "user": "postgres",
+  "password": "mummydee14"
+}
